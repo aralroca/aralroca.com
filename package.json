@@ -2,6 +2,9 @@
   "name": "aralroca.com",
   "type": "module",
   "private": true,
+  "engines": {
+    "node": "26.x"
+  },
   "scripts": {
     "dev": "janux dev",
     "build": "bun run rss && janux build",
