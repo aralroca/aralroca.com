@@ -30,7 +30,7 @@ This is what I'll talk about:
 
 ## The year everything got faster
 
-The year started with [Kitmul](https://kitmul.com/en), which went from a testing ground for my libraries to 300+ browser tools in three weeks. I wrote about it [here](ai-agents-should-be-the-app), but in short: when an idea takes minutes instead of hours, you stop choosing between ideas and you build them all.
+The year started with [Kitmul](https://kitmul.com/en), which went from a testing ground for my libraries to 300+ browser tools in three weeks. I wrote about it [here](/blog/ai-agents-should-be-the-app), but in short: when an idea takes minutes instead of hours, you stop choosing between ideas and you build them all.
 
 Then came [gui-agent](https://github.com/aralroca/gui-agent), to let an agent operate a web app through the tools the app itself exposes. And [Janux](https://janux.build), a fullstack framework where the same component is UI for humans and tools for agents. This blog runs on it now.
 
@@ -59,7 +59,7 @@ Before the agents, my loop was more or less this one:
 4. **Build it.** Now for real, because at this point I knew what I was doing.
 5. **Validate it.** Check that it really solves the problem.
 
-This blog is full of posts that came out of steps 2 and 3. I wrote about [WebGL](first-steps-in-webgl), [WebAssembly](first-steps-webassembly-rust) or [HTML streaming](html-node-streaming) because I had to fight with them first.
+This blog is full of posts that came out of steps 2 and 3. I wrote about [WebGL](/blog/first-steps-in-webgl), [WebAssembly](/blog/first-steps-webassembly-rust) or [HTML streaming](/blog/html-node-streaming) because I had to fight with them first.
 
 It was slow, and many ideas died before getting to the end. But once I finished something I knew how it worked, and nobody had to explain it to me.
 
@@ -174,7 +174,7 @@ So, what does a harness engineer do?
 
 An LLM alone only produces text. The **harness** is the code around it that turns it into an agent: the loop, the tools it can call, the context it sees, the memory, the permissions, when it has to stop and ask a human, and how you measure if it's doing it well.
 
-My main project has been **Didit Copilot**, the agent that lives inside the Didit console, where companies manage their identity verification. You ask for something in natural language and it does it in front of you: it queries your data, opens pages, applies filters, builds verification workflows on the canvas. It doesn't take screenshots or move your mouse, because the app exposes its own actions to the agent. I explained the architecture in [this post](didit-copilot-agent-inside-the-app), so I won't repeat it here.
+My main project has been **Didit Copilot**, the agent that lives inside the Didit console, where companies manage their identity verification. You ask for something in natural language and it does it in front of you: it queries your data, opens pages, applies filters, builds verification workflows on the canvas. It doesn't take screenshots or move your mouse, because the app exposes its own actions to the agent. I explained the architecture in [this post](/blog/didit-copilot-agent-inside-the-app), so I won't repeat it here.
 
 After a few months, I can say that the demo was the easy part. Most of my time now goes to finding out where the agent fails and why. Sometimes it's the model, but it can also be a tool, missing context or an ambiguous instruction. Then you have to fix it for all the cases, not just the one you saw, and check that you didn't break something else in the process.
 
